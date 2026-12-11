@@ -1,8 +1,10 @@
 <div align="center" markdown="1">
 
-<img src="https://github.com/user-attachments/assets/0a81cdc1-d957-47a9-b151-f5571be0d038" width="80" />
+<img src=".github/scriptye-mark.svg" alt="Scriptye" width="80" height="80" />
 
-# Frappe UI
+# Scriptye UI
+
+This distribution of Frappe UI retains the [original MIT license](license.md).
 
 **The all-in-one toolkit for modern frontends. High-quality components, app recipes and AI-ready docs.**
 
@@ -10,12 +12,10 @@
 <a href="https://www.npmjs.com/package/frappe-ui"><img alt="npm downloads" src="https://img.shields.io/npm/dm/frappe-ui.svg?style=flat" /></a>
 <a href="./license.md"><img alt="MIT license" src="https://img.shields.io/npm/l/frappe-ui.svg?style=flat" /></a>
 
-<a href="https://ui.frappe.io">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="./assets/readme-hero-dark.png" />
-<img width="1392" alt="The Button page on the Frappe UI documentation site" src="./assets/readme-hero-light.png" />
+<img width="1392" alt="أمثلة عربية تفاعلية لأزرار سكربتي" src="./assets/readme-hero-light.png" />
 </picture>
-</a>
 
 [Documentation](https://ui.frappe.io) ·
 [Getting started](https://ui.frappe.io/docs/getting-started) ·
@@ -175,10 +175,5 @@ design rules, [`CONTEXT.md`](./CONTEXT.md) for the shared vocabulary and
 
 <br>
 <div align="center">
-	<a href="https://frappe.io" target="_blank">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://frappe.io/files/Frappe-white.png">
-			<img src="https://frappe.io/files/Frappe-black.png" alt="Frappe Technologies" height="28"/>
-		</picture>
-	</a>
+	<a href="https://scriptye.com"><img src=".github/scriptye-mark.svg" height="28" alt="Scriptye" /></a>
 </div>
