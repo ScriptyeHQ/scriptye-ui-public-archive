@@ -31,7 +31,7 @@ function sayHello() {
       <Button
         icon-left="lucide-book-open"
         label="Docs"
-        href="https://ui.frappe.io"
+        href="https://scriptye.com"
       />
     </div>
   </PageHeader>
