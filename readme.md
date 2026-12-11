@@ -1,8 +1,10 @@
 <div align="center" markdown="1">
 
-<img src="https://github.com/user-attachments/assets/0a81cdc1-d957-47a9-b151-f5571be0d038" width="80" />
+<img src=".github/scriptye-mark.svg" alt="Scriptye" width="80" height="80" />
 
-# Frappe UI
+# Scriptye UI
+
+This distribution of Frappe UI retains the [original MIT license](license.md).
 
 **The all-in-one toolkit for modern frontends. High-quality components, app recipes and AI-ready docs.**
 
@@ -175,10 +177,5 @@ design rules, [`CONTEXT.md`](./CONTEXT.md) for the shared vocabulary and
 
 <br>
 <div align="center">
-	<a href="https://frappe.io" target="_blank">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="https://frappe.io/files/Frappe-white.png">
-			<img src="https://frappe.io/files/Frappe-black.png" alt="Frappe Technologies" height="28"/>
-		</picture>
-	</a>
+	<a href="https://scriptye.com"><img src=".github/scriptye-mark.svg" height="28" alt="Scriptye" /></a>
 </div>
