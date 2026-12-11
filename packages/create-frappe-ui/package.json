@@ -9,10 +9,10 @@
     "vite",
     "create"
   ],
-  "homepage": "https://ui.frappe.io",
+  "homepage": "https://scriptye.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/frappe/frappe-ui.git",
+    "url": "git+https://github.com/ScriptyeHQ/scriptye-ui-public-archive.git",
     "directory": "packages/create-frappe-ui"
   },
   "license": "MIT",

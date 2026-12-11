@@ -42,7 +42,7 @@ Templates:
   frappe      The frontend of a Frappe app. Run it from apps/<app>.
   standalone  A Vite app with no Frappe server.
 
-Docs: https://ui.frappe.io/docs/getting-started`
+Docs: https://scriptye.com`
 
 /** An expected failure. Its message is all the user needs to see. */
 class CliError extends Error {}
@@ -57,7 +57,7 @@ export async function run(argv) {
     } else {
       const message = error instanceof Error ? error.message : String(error)
       p.cancel(
-        `${message}\n${styleText('dim', 'This is a bug. Please report it at https://github.com/frappe/frappe-ui/issues')}`,
+        `${message}\n${styleText('dim', 'This is a bug. Please report it at https://github.com/ScriptyeHQ/scriptye-ui-public-archive/issues')}`,
       )
     }
     process.exit(1)

@@ -1,6 +1,6 @@
 # create-frappe-ui
 
-Create a [frappe-ui](https://ui.frappe.io) app in one command.
+Create a [frappe-ui](https://scriptye.com) app in one command.
 
 ```sh
 npm create frappe-ui@latest
